@@ -9,7 +9,7 @@ Deterministic broadcast and social-platform quality gate for code-rendered motio
 
 ## Prerequisites
 
-- **Python 3.9+** (standard library only — no third-party Python packages required)
+- **Python 3.9+** (standard library only, zero third-party Python packages required)
 - **FFmpeg & FFprobe** on `PATH`
 
 ## Standard QA Workflow (Run Before Every Delivery)
@@ -56,5 +56,5 @@ Use `--crf 23` for heavy film-grain or noisy backgrounds to shrink file size wit
 
 ## Reference Documentation
 
-- `references/platform-safe-zones.md` — Exact 2026 safe-zone coordinates and pixel margins for Instagram Reels, TikTok, YouTube Shorts, LinkedIn, and 16:9 widescreen.
-- `references/delivery-specs.md` — Codec, color space, loudness, bitrate, and common code-to-video failure fixes.
+- `references/platform-safe-zones.md`: exact 2026 safe-zone coordinates and pixel margins for Instagram Reels, TikTok, YouTube Shorts, LinkedIn, and 16:9 widescreen.
+- `references/delivery-specs.md`: codec, color space, loudness, bitrate, and common code-to-video failure fixes.
